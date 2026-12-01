@@ -1,0 +1,115 @@
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+CPU family:                              6
+Model:                                   106
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+Socket(s):                               1
+Stepping:                                6
+CPU(s) scaling MHz:                      122%
+CPU max MHz:                             2800.0000
+CPU min MHz:                             800.0000
+BogoMIPS:                                5586.87
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves vnmi avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid fsrm arch_capabilities
+Virtualization:                          VT-x
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               48 KiB (1 instance)
+L1i cache:                               32 KiB (1 instance)
+L2 cache:                                1.3 MiB (1 instance)
+L3 cache:                                48 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0,1
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Vulnerable
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Retpoline
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+               total        used        free      shared  buff/cache   available
+Mem:            7941        1966         180          64        6174        5974
+Swap:              0           0           0
+           CPU0       CPU1       
+  0:        127          0  IR-IO-APIC   2-edge      timer
+  1:          0          9  IR-IO-APIC   1-edge      i8042
+  4:          0       1169  IR-IO-APIC   4-edge      ttyS0
+  8:          0          0  IR-IO-APIC   8-edge      rtc0
+  9:          0          0  IR-IO-APIC   9-fasteoi   acpi
+ 12:        157          0  IR-IO-APIC  12-edge      i8042
+ 14:          0          0  IR-IO-APIC  14-edge      ata_piix
+ 15:          0       2110  IR-IO-APIC  15-edge      ata_piix
+ 24:       6440       2781  Hyper-V PCIe MSI 20803780608-edge      mlx5_async0@pci:009b:00:02.0
+ 25:        406     398595  Hyper-V PCIe MSI 20803780609-edge      mlx5_comp0@pci:009b:00:02.0
+ 26:     308129        512  Hyper-V PCIe MSI 20803780610-edge      mlx5_comp1@pci:009b:00:02.0
+NMI:          0          0   Non-maskable interrupts
+LOC:          0          0   Local timer interrupts
+SPU:          0          0   Spurious interrupts
+PMI:          0          0   Performance monitoring interrupts
+IWI:      20751      19921   IRQ work interrupts
+RTR:          0          0   APIC ICR read retries
+RES:     123058     140612   Rescheduling interrupts
+CAL:     518119     539808   Function call interrupts
+TLB:          0          0   TLB shootdowns
+TRM:          0          0   Thermal event interrupts
+THR:          0          0   Threshold APIC interrupts
+DFR:          0          0   Deferred Error APIC interrupts
+MCE:          0          0   Machine check exceptions
+MCP:          6          6   Machine check polls
+HYP:     118458       4190   Hypervisor callback interrupts
+HRE:          0          0   Hyper-V reenlightenment interrupts
+HVS:     707858     717932   Hyper-V stimer0 interrupts
+ERR:          0
+MIS:          0
+PIN:          0          0   Posted-interrupt notification event
+NPI:          0          0   Nested posted-interrupt event
+PIW:          0          0   Posted-interrupt wakeup event
+NAME    MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0     7:0    0    74M  1 loop 
+loop1     7:1    0  44.7M  1 loop 
+loop2     7:2    0 115.2M  1 loop 
+loop3     7:3    0   257G  0 loop 
+loop4     7:4    0    32G  0 loop /var/lib/docker
+                                  /var/lib/containerd
+                                  /home/vscode/.minikube
+                                  /workspaces/.codespaces/.persistedshare
+                                  /etc/hosts
+                                  /etc/hostname
+                                  /etc/resolv.conf
+                                  /workspaces
+loop5     7:5    0   500M  0 loop 
+sda       8:0    0    30G  0 disk 
+├─sda1    8:1    0  29.9G  0 part /workspaces/.codespaces/shared
+│                                 /.codespaces/bin
+│                                 /vscode
+│                                 /usr/sbin/docker-init
+├─sda14   8:14   0     4M  0 part 
+└─sda15   8:15   0   106M  0 part 
+sdb       8:16   0    45G  0 disk 
+└─sdb1    8:17   0    45G  0 part /tmp
+sdc       8:32   0   512G  0 disk 
+└─sdc1    8:33   0   512G  0 part 
+sr0      11:0    1   628K  1 rom  
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   12G   19G  38% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/root        29G   16G   14G  55% /vscode
+/dev/sdb1        44G  2.4G   40G   6% /tmp
+/dev/loop4       32G   12G   19G  38% /workspaces
