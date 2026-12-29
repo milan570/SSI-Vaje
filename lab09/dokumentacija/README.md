@@ -46,6 +46,6 @@ Požarni zid `ufw`: privzeto zavrni dohodni promet, dovoljeni so porti 22, 80 in
 Glej datoteko `ukazi.txt` v tej mapi.
 
 ## 6. Dostop
-- WordPress: uporabnik `admin` (geslo Vaja09SSI)
+- WordPress: uporabnik `admin` (geslo posredujem ločeno)
 - Linux uporabniki: ana, marko, jelena, petar, sara, nikola (geslo `Lozinka123`, samo za vajo)
 - Baza: `cms_user` / `cms_baza`
