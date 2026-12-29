@@ -1,0 +1,23 @@
+    1  pwd
+    2  touch ~/vaje/vaja1/vaja1.txt
+    3  nano ~/vaje/vaja1/vaja1.txt
+    4  ls /srv/share
+    5  getent group vodstvo
+    6  sudo service apache2 start
+    7  sudo service mariadb start
+    8  sudo service cron start
+    9  sudo service apache2 status
+   10  sudo service cron status
+   11  sudo apt install -y ufw fail2ban
+   12  sudo ufw allow 22/tcp
+   13  sudo ufw allow 80/tcp
+   14  sudo ufw allow 443/tcp
+   15  sudo ufw status verbose
+   16  sudo ufw enable
+   17  sudo ufw status verbose
+   18  curl -I http://localhost/wordpress/wp-login.php
+   19  sudo service fail2ban start
+   20  sudo fail2ban-client status
+   21  sudo ufw status verbose > /workspaces/SSI-Vaje/lab09/konfiguracija/ufw-status.txt
+   22  sudo fail2ban-client status > /workspaces/SSI-Vaje/lab09/konfiguracija/fail2ban-status.txt
+   23  history | tail -n 300 > /workspaces/SSI-Vaje/lab09/dokumentacija/ukazi.txt
